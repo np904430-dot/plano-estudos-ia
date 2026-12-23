@@ -1,17 +1,38 @@
 # Semana 01: APIs e JSON
 
-**Datas:** 28/12/2026 a 03/01/2027
+> Modelo: duplique este arquivo como `semana-02.md`, `semana-03.md` e `semana-04.md`, e troque o título, as datas, os temas de cada dia e a entrega.
 
-> Modelo: duplique este arquivo como `semana-02.md` e troque o título, as datas e a entrega.
+- **Datas:** 28/12/2026 a 03/01/2027
+- **Entrega da semana:** programa que recebe um CEP e mostra o endereço
 
-## O que estudei
-- **Seg:**
-- **Ter:**
-- **Qua:**
-- **Qui:**
-- **Bootcamp (sex a dom):**
+## Dia a dia
 
-## Explicando com as minhas palavras
+### Segunda (28/12): ler e gravar JSON
+- **O que fiz:**
+- **O que aprendi:**
+- **Onde travei:**
+
+### Terça (29/12): chamar a API do ViaCEP com `requests`
+- **O que fiz:**
+- **O que aprendi:**
+- **Onde travei:**
+
+### Quarta (30/12): tratar CEP errado e falta de internet com `try/except`
+- **O que fiz:**
+- **O que aprendi:**
+- **Onde travei:**
+
+### Quinta (31/12): refazer sem olhar
+- **O que fiz:**
+- **O que aprendi:**
+- **Onde travei:**
+
+### Sexta a domingo (01/01 a 03/01): bootcamp da DIO
+- **Módulo ou aula:**
+- **Principais anotações:**
+
+## Resumo com as minhas palavras
+De 3 a 5 linhas, sem olhar os materiais:
 
 
 ## Código que quero lembrar
@@ -24,12 +45,12 @@
 |---|---|---|
 | | | |
 
-## Dúvidas em aberto
--
+## Dúvidas para revisar
+- [ ] 
 
-## Entrega da semana
-- [ ] Programa que recebe um CEP e mostra o endereço
+## Entrega
+- [ ] Concluída
 - **Onde está:**
 
 ## Para a próxima semana
--
+- 
